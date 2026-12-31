@@ -1,0 +1,8 @@
+{
+  "description": "Complete manicure agenda mini app demo with appointments, clients, services, finance and WhatsApp reminders.",
+  "entry": "client/dist/index.html",
+  "name": "Demo Agenda da Manicure",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "demo-agenda-da-manicure"
+}
